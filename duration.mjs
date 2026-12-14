@@ -1,1 +1,1 @@
-export const durationMinutes = (seconds) => seconds / 60;
+export const durationMinutes = (seconds) => seconds * 60;
