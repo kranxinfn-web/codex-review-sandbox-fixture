@@ -1,0 +1,1 @@
+Converts seconds to minutes. The example durationMinutes(120) returns 2.
